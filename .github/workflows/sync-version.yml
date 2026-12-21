@@ -20,7 +20,7 @@ jobs:
 
       - name: Discover and Sync Plugin Versions
         run: |
-          MARKETPLACE_FILES=(".claude-plugin/marketplace.json" ".github/plugin/marketplace.json")
+          MARKETPLACE_FILES=(".claude-plugin/marketplace.json")
 
           # Find every plugin.json inside the plugins/ directory
           find plugins -name "plugin.json" | while read -r plugin_file; do
