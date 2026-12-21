@@ -14,7 +14,11 @@
         "name": "Srdjan Perovic"
       },
       "category": "Education",
-      "tags": ["education", "animals", "latin"]
+      "tags": [
+        "education",
+        "animals",
+        "latin"
+      ]
     }
   ]
 }
