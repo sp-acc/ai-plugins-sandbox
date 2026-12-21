@@ -10,7 +10,6 @@ description: >-
   clearly asks how a creature is formally classified, and when /in-latin is used
   with no animal given.
 argument-hint: "[animal name]"
-user-prompt: /in-latin
 ---
 
 # in-latin — Animal names in Latin

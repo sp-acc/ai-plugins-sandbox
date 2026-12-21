@@ -12,11 +12,11 @@ When the user invokes the skill, the plugin responds with:
 - whether the animal is extant or extinct
 - a brief educational description
 
-The plugin supports the `/in-latin` command and is designed for quick lookup and classroom-style learning.
+The plugin supports the `/in-latin` skill command (namespaced as `/in-latin:in-latin`) and is designed for quick lookup and classroom-style learning.
 
 ## Skill command
 
-- Command: `/in-latin`
+- Command: `/in-latin:in-latin` (bare `/in-latin` also works unless taken)
 - Argument hint: `[animal name]`
 
 ## Example prompts
@@ -46,23 +46,23 @@ The skill follows a consistent, honest response pattern:
 - Version: `1.1.0`
 - Author: `Srdjan Perovic`
 - Category: `Education`
-- Tags: `education`, `animals`, `latin`
+- Keywords: `education`, `animals`, `latin`
 
 ## Repository layout
 
 ```text
 plugins/animal/
 ├── README.md
+├── .claude-plugin/
+│   └── plugin.json
 └── skills/
     └── in-latin/
-        ├── SKILL.md
-        └── .claude-plugin/
-            └── plugin.json
+        └── SKILL.md
 ```
 
 ## Files
 
-- [skills/in-latin/.claude-plugin/plugin.json](skills/in-latin/.claude-plugin/plugin.json) — plugin manifest and metadata
+- [.claude-plugin/plugin.json](.claude-plugin/plugin.json) — plugin manifest and metadata
 - [skills/in-latin/SKILL.md](skills/in-latin/SKILL.md) — skill logic and instruction rules
 
 ## Example response format
